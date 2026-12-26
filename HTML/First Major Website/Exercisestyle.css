@@ -1,14 +1,25 @@
 div p:first-child{
+    border: 2px solid black;
     background-color: yellow;
     color: red;
     margin-bottom: 10px;
+    width: 50%;
+    height: fit-content;
+    min-width: 200px;
+    min-height: 200px;
 }
 div p{
+    border: 2px solid black;
     background-color: blue;
     color: white;
+    width:50%;
+    height:fit-content;
     margin-top: 30px;
+    margin-bottom: 30px;
 }
 table {
+    table-size: auto;
+    width: 50%;
     border : 1px solid black;
     border-collapse: collapse;
 }
@@ -36,4 +47,18 @@ tfoot{
 *{
     margin:0;
     padding:0;
+}
+html{
+    font-size: 12px;
+}
+body{
+    font-family: Times New Roman, Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+div{
+    font-size: 15px;
+    display: inline-flex;
+}
+div > p{
+    font-size: 1.5rem;
 }
