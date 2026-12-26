@@ -1,0 +1,39 @@
+div p:first-child{
+    background-color: yellow;
+    color: red;
+    margin-bottom: 10px;
+}
+div p{
+    background-color: blue;
+    color: white;
+    margin-top: 30px;
+}
+table {
+    border : 1px solid black;
+    border-collapse: collapse;
+}
+thead{
+    background-color:aquamarine;
+}
+tfoot{
+    background-color:lawngreen;
+}
+.Science{
+    background-color: lightblue;
+}
+.Mathematics{
+    background-color: rgb(128, 208, 240);
+}
+.English{
+    background-color: #90c2ee;
+}
+.S_No{
+    background-color: hsl(75, 73%, 75%);
+}
+.Marks{
+    background-color: hsl(22, 73%, 75%);
+}
+*{
+    margin:0;
+    padding:0;
+}

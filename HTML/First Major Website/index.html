@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Welcome to my first website!</h1>
+    <h2>My name is Ayan Farooqui</h2>
+    <h4>My course is MCA</h4>
+    <h3>My University Name is Aligarh Muslim University</h3>
+    <p>This is My First Website. And, I am learning The Full-Stack Web Development.</p>
+    <a target = "_blank" href="https://www.youtube.com"> Click Here to visit YouTube</a>
+    
+    <table border="4">
+        <tr>
+            <th><b>Subject</b></th>
+            <th><b>Marks</b></th>
+        </tr>
+        <tr>
+            <td>Maths</td>
+            <td>90</td>
+        </tr>
+        <tr>
+            <td>Science</td>
+            <td>85</td>
+        </tr>
+        <tr>
+            <td>English</td>
+            <td>95</td>
+        </tr>
+    </table>
+    <form action = "post">
+        <div>
+            <label for="name">Enter Your Name: </label>
+        <input type="text" id="name" placeholder="Enter Your Name" required autofocus>
+        </div>
+        <div>
+            <label for="email">Enter your Email: </label>
+            <input type="email" id="email" placeholder="Enter your Email" required>
+        </div>
+        <div>
+            <label for="password">Enter your Password: </label>
+            <input type = "password" id="password" placeholder="Enter your Password" required>
+        </div>
+        <div>
+            <label for="gender">Select your Gender:</label>
+            <input type="radio" name="gender" id="male" value="male">
+            <label for="male">Male</label>
+            <input type="radio" name="gender" id="female" value="female">
+            <label for="female">Female</label>
+        </div>
+        <div>
+            <label for="course">Select your Course:</label>
+            <select name="course" id="course" required>
+                <option value="">------Select your Course------</option>
+                <option value="MCA">MCA</option>
+                <option value="BCA">BCA</option>
+                <option value="MSc Computer Science">MSc Computer Science</option>
+            </select>
+        </div>
+        <div>
+            <label for="message">Enter your Message:</label>
+            <textarea name="message" id="message" cols="30" rows="4" placeholder="Enter Your FeedBack In Here!" required></textarea>
+        </div>
+        <input type="submit" value="submit">
+    </form>
+    <script src="script.js"></script>
+</body>
+</html>
