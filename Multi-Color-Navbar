@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi Color Navbar</title>
+</head>
+<style>
+    :root{
+        --color: rgb(26, 93, 114);
+        --seccolor: rgb(33, 168, 212);
+    }
+    *{
+        margin: 0;
+        padding: 0;
+    }
+    body{
+        background-color:var(--seccolor);
+    }
+    nav{
+        background-color: var(--color);
+    }
+    ul li{
+        font-family:'Times New Roman', Times, serif;
+        font-weight: 300;
+        list-style: none;
+        display: inline;
+        padding: 23px;
+        color: white;
+    }
+    ul li a{
+        text-decoration: none;
+        color:white;
+    }
+    footer{
+        background-color: var(--color);
+    }
+    .box1{
+        border: 2px solid black;
+        size: ;
+    }
+    .box2{
+        border: 2px solid black;
+    }
+</style>
+<body>
+    <nav>
+        <ul>
+            <li><a href="\">Home</a></li>
+            <li><a href="\">About</a></li>
+            <li><a href="\">Services</a></li>
+            <li><a href="\">Contact Us</a></li>
+        </ul>
+    </nav>
+    <div class="box">
+        <div class="box box1"> Hello</div>
+        <div class="box box2">Hii</div>
+        <div class="box box3">Hey</div>
+        <div class="box box4">Hola</div>
+    </div>
+    <footer>
+        <div class="footer">&copy;copyright-2023</div>
+    </footer>
+</body>
+</html>
