@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid</title>
+</head>
+<style>
+    @media screen and (max-width: 1145px) {
+        .grid {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    .logo img {
+        width: 168px;
+    }
+
+    nav {
+        display: flex;
+        border: 2px solid black;
+        justify-content: space-around;
+        align-items: flex-end;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    }
+
+    .container ul {
+        display: flex;
+        gap: 30px;
+        cursor: pointer;
+    }
+
+    .container ul li {
+        list-style: none;
+    }
+
+    .container ul li span {
+        padding: 0 5px;
+    }
+
+    .item {
+        padding: 23px;
+        background: #f9f9f9;
+        border-radius: 12px;
+        font-size: 20px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        text-align: center;
+    }
+
+    .item-lang {
+        align-items: center;
+        font-weight: 700;
+        padding-bottom: 32px;
+    }
+
+    .btn {
+        background-color: #13a9e4;
+        color: #f9f9f9;
+    }
+
+    .item button:nth-of-type(2) {
+        background-color: green;
+    }
+
+    .btn a {
+        text-decoration: none;
+        color: white;
+    }
+    .grid{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 12px;
+    }
+    .section{
+        display: flex;
+        align-items: flex-end;
+        gap: 500px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .small{
+        font-size: 12px;
+        align-content: flex-end;
+    }
+    .second{
+        max-width: 50vw;
+        margin:auto;
+    }
+    .section img{
+        padding: 0px 12px;
+    }
+    .Download{
+        display: inline;
+        font-size: larger;
+        font-weight: 700;
+    }
+</style>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="https://www.ultraedit.com/wp-content/uploads/2023/01/Dark-logo.png" alt="">
+            </div>
+            <div class="container">
+                <ul>
+                    <li><span>Home<svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M6 9L11.2929 14.2929C11.6262 14.6262 11.7929 14.7929 12 14.7929C12.2071 14.7929 12.3738 14.6262 12.7071 14.2929L18 9"
+                                    stroke="#141B34" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg></span></li>
+                    <li><span>Services<svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M6 9L11.2929 14.2929C11.6262 14.6262 11.7929 14.7929 12 14.7929C12.2071 14.7929 12.3738 14.6262 12.7071 14.2929L18 9"
+                                    stroke="#141B34" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg></span></li>
+                    <li><span>Contact Us<svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M6 9L11.2929 14.2929C11.6262 14.6262 11.7929 14.7929 12 14.7929C12.2071 14.7929 12.3738 14.6262 12.7071 14.2929L18 9"
+                                    stroke="#141B34" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg></span></li>
+                    <li><span>About Us<svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M6 9L11.2929 14.2929C11.6262 14.6262 11.7929 14.7929 12 14.7929C12.2071 14.7929 12.3738 14.6262 12.7071 14.2929L18 9"
+                                    stroke="#141B34" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg></span></li>
+                    <li><img src="https://www.ultraedit.com/wp-content/themes/Divi_Child/img/Lang.png" alt="">
+            </div>
+            </li>
+            </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <div class="section">
+            <img src="https://www.ultraedit.com/wp-content/uploads/2022/11/UE.png" alt="">
+            <span class="Download">Download UltraEdit</span>
+            <span class="small">v2026.1(released 08/16/2026) | Hotfix</span>
+        </div>
+   <div class="grid">
+         <div class="item">
+            <div class="item-lang">English</div>
+            <button class="btn blue"><a href="/ue_english.exe">Download 32-bit</a></button>
+            <button class="btn blue"><a href="/ue_english.exe">Download 64-bit</a></button>
+        </div>
+        <div class="item">
+            <div class="item-lang">English</div>
+            <button class="btn blue"><a href="/ue_english.exe">Download 32-bit</a></button>
+            <button class="btn blue"><a href="/ue_english.exe">Download 64-bit</a></button>
+        </div>
+        <div class="item">
+            <div class="item-lang">English</div>
+            <button class="btn blue"><a href="/ue_english.exe">Download 32-bit</a></button>
+            <button class="btn blue"><a href="/ue_english.exe">Download 64-bit</a></button>
+        </div>
+        <div class="item">
+            <div class="item-lang">English</div>
+            <button class="btn blue"><a href="/ue_english.exe">Download 32-bit</a></button>
+            <button class="btn blue"><a href="/ue_english.exe">Download 64-bit</a></button>
+        </div>
+        <div class="item">
+            <div class="item-lang">English</div>
+            <button class="btn blue"><a href="/ue_english.exe">Download 32-bit</a></button>
+            <button class="btn blue"><a href="/ue_english.exe">Download 64-bit</a></button>
+        </div>
+        <div class="item">
+            <div class="item-lang">English</div>
+            <button class="btn blue"><a href="/ue_english.exe">Download 32-bit</a></button>
+            <button class="btn blue"><a href="/ue_english.exe">Download 64-bit</a></button>
+        </div>
+        <div class="item">
+            <div class="item-lang">English</div>
+            <button class="btn blue"><a href="/ue_english.exe">Download 32-bit</a></button>
+            <button class="btn blue"><a href="/ue_english.exe">Download 64-bit</a></button>
+        </div>
+        <div class="item">
+            <div class="item-lang">English</div>
+            <button class="btn blue"><a href="/ue_english.exe">Download 32-bit</a></button>
+            <button class="btn blue"><a href="/ue_english.exe">Download 64-bit</a></button>
+        </div>
+        <div class="item">
+            <div class="item-lang">English</div>
+            <button class="btn blue"><a href="/ue_english.exe">Download 32-bit</a></button>
+            <button class="btn blue"><a href="/ue_english.exe">Download 64-bit</a></button>
+        </div>
+        <div class="item">
+            <div class="item-lang">English</div>
+            <button class="btn blue"><a href="/ue_english.exe">Download 32-bit</a></button>
+            <button class="btn blue"><a href="/ue_english.exe">Download 64-bit</a></button>
+        </div>
+   </div>
+    </main>
+</body>
+
+</html>
